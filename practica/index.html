@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ETL Pipeline · Simulador — Humbrahexx Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="controles">
+    <button id="btnIniciar">▶ INICIAR</button>
+    <button id="btnReiniciar">⟲ REINICIAR</button>
+    <label>Velocidad
+      <select id="selVelocidad">
+        <option value="0.5">0.5×</option>
+        <option value="1" selected>1×</option>
+        <option value="2">2×</option>
+      </select>
+    </label>
+    <button id="btnDescargar" title="Descargar las filas cargadas">⬇ CSV</button>
+    <button id="btnSonido" title="Sonido">🔊</button>
+  </div>
+  <div class="lienzo"><canvas id="escena" width="1920" height="1080"></canvas></div>
+
+  <script src="datos.js"></script>
+  <script src="etl.js"></script>
+  <script src="simulacion.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; background: #05080a; color: #d8ffe0; font-family: Montserrat, "Segoe UI", sans-serif; overflow: hidden; }
+.lienzo { position: fixed; inset: 0; display: grid; place-items: center; }
+canvas { width: 100vw; height: 56.25vw; max-height: 100vh; max-width: 177.78vh; display: block; }
+.controles { position: fixed; top: 12px; right: 16px; z-index: 2; display: flex; gap: 8px; align-items: center;
+  padding: 8px 10px; border-radius: 12px; background: rgba(16, 32, 22, .6); border: 1px solid rgba(108, 255, 72, .35);
+  backdrop-filter: blur(8px); }
+.controles button, .controles select { background: rgba(108, 255, 72, .12); color: #6cff48; border: 1px solid rgba(108, 255, 72, .5);
+  border-radius: 8px; padding: 6px 12px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.controles button:hover { background: rgba(108, 255, 72, .25); }
+.controles label { font-size: 13px; display: flex; gap: 6px; align-items: center; }
+body.grabando .controles { display: none; }
